@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+  
+ <div>
+   <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر بسيط مع Media Query</title>
+    <style>
+        body {
+            background-color: #3399ff; /* خلفية أزرق */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .products {
+            display: flex;
+            flex-direction: row; /* افتراضي: جنب بعض */
+            gap: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            width: 30%; /* تقريبًا 3 منتجات في الصف */
+        }
+
+        .product img {
+            width:30%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        /* Media query: الجوال / الشاشات الصغيرة */
+        @media (max-width: 1200px) {
+            .products {
+                flex-direction: column; /* المنتجات تحت بعض */
+            }
+
+            .product {
+                width: 100%; /* كل منتج يأخذ العرض بالكامل */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="منتج 1">
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="منتج 2">
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="منتج 3">
+        </div>
+    </div>
+</body>
+</html>
+   
+ </div>
+  
+</body>
+</html>
